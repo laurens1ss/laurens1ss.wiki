@@ -1,10 +1,6 @@
 # [Home](Home)
 ## Project Proposal
 ### [Summary](Summary)
-### [Objectives](Objectives)
-### [Approach](Approach)
-### [Project Management](Project-Management)
-### [Deliverables](Deliverables)
 
 ## Iteration 1
 ### [Formulating Software Requirements](Formulating-Software-Requirements)
